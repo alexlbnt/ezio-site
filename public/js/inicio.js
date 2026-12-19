@@ -83,8 +83,10 @@ function mostrar(i, aviso = MODOS[i][1]) {
   oled.modo = MODOS[i][0];
   $('estadoOled').textContent = aviso;
 }
-// O LED acende mais forte por um instante, para mostrar que o relógio percebeu o toque.
+// O disco gira e o LED acende mais forte por um instante, para mostrar que o relógio percebeu o toque.
+let giro = 0;
 function piscarLed() {
+  $('disco').style.transform = `rotate(${giro += 45}deg)`;
   $('led').classList.add('aceso');
   clearTimeout(piscarLed.fim);
   piscarLed.fim = setTimeout(() => $('led').classList.remove('aceso'), 350);
