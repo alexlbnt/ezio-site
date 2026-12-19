@@ -8,4 +8,9 @@ Site estático, sem dependências. A pasta publicada é `public/`.
 - `node ferramentas/gerar-imagens.mjs`: gera o ícone e a imagem de compartilhamento.
 - `node ferramentas/servir.mjs`: abre o site em http://localhost:4173.
 
+## Publicação
+
+A Vercel publica sozinha cada envio para a `main` em https://ezio-assistente.vercel.app. Ela não monta as páginas:
+rode `node ferramentas/montar.mjs` e inclua os arquivos de `public/` no commit.
+
 As fontes Handjet e Familjen Grotesk têm licença SIL OFL (textos em `public/fontes/`).
