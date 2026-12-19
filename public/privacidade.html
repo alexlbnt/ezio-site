@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade do Ezio</title>
+<meta name="description" content="Quais dados o assistente Ezio usa, para onde eles vão e como apagá-los.">
+<meta name="theme-color" content="#7dd3fc">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Política de privacidade do Ezio">
+<meta property="og:description" content="Quais dados o assistente Ezio usa, para onde eles vão e como apagá-los.">
+<meta property="og:image" content="https://ezio-assistente.vercel.app/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Os dois olhos azuis de pixel do Ezio numa tela preta">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://ezio-assistente.vercel.app/privacidade">
+<link rel="canonical" href="https://ezio-assistente.vercel.app/privacidade">
+<link rel="icon" href="/icone.svg" type="image/svg+xml">
+<link rel="icon" href="/icone-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/icone-180.png">
+<link rel="preload" href="/fontes/handjet.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fontes/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="/">Ezio</a>
+  <nav aria-label="Principal">
+    <a href="/#computador">No PC</a>
+    <a href="/#relogio">No relógio</a>
+    <a href="/privacidade" aria-current="page">Privacidade</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="politica">
+<h1>Política de privacidade</h1>
+<p>Atualizada em 19 de dezembro de 2026.</p>
+<p>O Ezio é um projeto pessoal de Alexandre Lopes. Ele roda no computador de quem o usa e não tem servidor próprio na internet. Esta página explica quais dados ele usa e para onde eles vão.</p>
+
+<h2>Dados do Google</h2>
+<p>Com a sua autorização, o Ezio lê, cria, altera e cancela eventos da sua agenda principal, e lê, cria e conclui tarefas da sua lista padrão. Toda alteração é lida em voz alta e só acontece depois da sua confirmação. Ele não acessa e-mail, contatos nem arquivos.</p>
+<p>A permissão que o Google mostra é mais ampla: ela cobre os eventos de todas as agendas que são suas e todas as suas tarefas. O Ezio usa só a agenda principal e a lista padrão.</p>
+<p>Enquanto está ligado, ele consulta a cada cinco minutos os compromissos de hoje e as tarefas pendentes, para já saber do seu dia quando você chamar.</p>
+<p>Esses dados servem só para responder a você e fazer o que você pediu. Eles não são vendidos nem usados em publicidade. A exceção é o que chega ao Google Gemini, a reserva: o plano gratuito tem outras regras, explicadas abaixo.</p>
+<p>O uso das informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
+
+<h2>Serviços que recebem dados</h2>
+<ul class="marcas">
+<li><strong>Microsoft Azure Speech:</strong> recebe o áudio dos pedidos, das conversas e das anotações, para transcrever, e o texto das respostas, para falar. As respostas podem conter itens da agenda e das tarefas.</li>
+<li><strong>Reconhecimento de fala do Windows:</strong> reconhece o nome “Ezio” e os comandos rápidos no próprio computador. Quando o Azure não está disponível, também transcreve a fala livre pela versão online, que envia o áudio à Microsoft.</li>
+<li><strong>Anthropic (Claude):</strong> recebe o texto da conversa, o que o Ezio guardou na memória, o resumo da conversa anterior, os compromissos de hoje, as tarefas vencidas ou com prazo para hoje e os itens que você consultar. Quando você pede, recebe também as suas anotações, o texto que você copiou e o resultado das ações, como a música que está tocando ou o uso do computador.</li>
+<li><strong>Google Gemini:</strong> é a reserva, usada quando o Claude falha ou não está configurado. Nesse caso, recebe o texto da conversa, a memória, o resumo da conversa anterior e os compromissos e tarefas do dia. Recebe também as anotações ou o texto copiado, se o pedido for para lê-los. O Ezio usa o plano gratuito do Gemini. Nele, segundo os <a href="https://ai.google.dev/gemini-api/terms">termos do Google</a>, o conteúdo enviado e as respostas podem ser usados para melhorar produtos do Google e ser lidos por revisores humanos.</li>
+<li><strong>Open-Meteo:</strong> informa o clima. Recebe a localização de uma cidade fixa, não a sua posição.</li>
+</ul>
+<p>Cada serviço trata os dados conforme os próprios termos.</p>
+
+<h2>Microfone</h2>
+<p>Enquanto está ligado, o Ezio espera ouvir o próprio nome, reconhecido no computador. Para não perder o começo do pedido, ele mantém na memória os últimos 30 segundos de áudio, que são substituídos o tempo todo e não são gravados em arquivo.</p>
+<p>Quando você o chama, o áudio do pedido é enviado para transcrição. Se ele ficar em dúvida se ouviu o nome, um trecho curto também é enviado, para conferir se era com ele.</p>
+<p>Depois de responder, ele continua ouvindo por alguns segundos, sem você repetir o nome: 8 segundos, ou 15 se a resposta terminou numa pergunta. No modo conversa, são 20 segundos. Nesse intervalo, o áudio do microfone vai para o serviço de transcrição.</p>
+<p>O botão de mudo interrompe a escuta.</p>
+
+<h2>Relógio</h2>
+<p>O relógio conversa com o computador pela rede local. Ele recebe o uso de processador e memória, a hora, se houve uma interação recente por voz e a música que está tocando. Ele não recebe a agenda, as tarefas nem o áudio.</p>
+
+<h2>O que fica no computador</h2>
+<ul class="marcas">
+<li>A autorização do Google, criptografada para o usuário do Windows.</li>
+<li>A memória, o resumo da última conversa e as anotações, em arquivos de texto.</li>
+<li>Registros de funcionamento, em arquivos de texto. Eles incluem o que você disse, as respostas e o resultado das ações: itens da agenda e das tarefas, anotações e textos copiados que você pediu para ler. Ficam no computador até você os apagar.</li>
+</ul>
+
+<h2>Remover o acesso e apagar os dados</h2>
+<p>Retire a autorização em <a href="https://myaccount.google.com/connections">Conexões da Conta do Google</a>. Para apagar o que está no computador, feche o Ezio e exclua a pasta <code>%LOCALAPPDATA%\Ezio</code> e o arquivo <code>ezio_memoria.txt</code> da Área de Trabalho.</p>
+<p>Isso não apaga o que já foi enviado aos serviços acima, que segue os termos de cada um.</p>
+
+<h2>Este site</h2>
+<p>O site não usa cookies, rastreadores nem formulários. As conversas mostradas nele são simulações e não enviam nada. O serviço que hospeda o site pode registrar dados técnicos de acesso, como o endereço IP.</p>
+
+<h2>Contato</h2>
+<p><a href="mailto:alexlbnt23@gmail.com">alexlbnt23@gmail.com</a></p>
+</main>
+
+<footer class="tinta">
+  <p>Projeto pessoal de Alexandre Lopes. Não está à venda e não tem cadastro.</p>
+  <nav aria-label="Rodapé">
+    <a href="/privacidade">Política de privacidade</a>
+    <a href="https://github.com/alexlbnt/Ezio-Brain">Código no GitHub</a>
+  </nav>
+</footer>
+</body>
+</html>
